@@ -18,9 +18,9 @@ Not yet implemented
 ```
 // Request
 {
-    “board_email”: <string>,
-    “description” : <string>,
-    “unix_timestamp” : <int>,
+    "board_email": <string>,
+    "description" : <string>,
+    "unix_timestamp" : <int>,
 }
 
 // Response
@@ -46,13 +46,13 @@ Not yet implemented
 ```
 // Request
 {
-    “Course-number”: <string>,
-    “Professor-name”: <string>,
-    “Complaint-Nature”: <string>,
-    “Concern-Description”: <string>,
-    “Peer-Concerns”: <string>,
-    “Spoken-to-Professor”: <string>,
-    “solution”:<string>,
+    "Course-number": <string>,
+    "Professor-name": <string>,
+    "Complaint-Nature": <string>,
+    "Concern-Description": <string>,
+    "Peer-Concerns": <string>,
+    "Spoken-to-Professor": <string>,
+    "solution":<string>,
 }
 
 // Response
