@@ -16,6 +16,7 @@ Ultimatley your job here is to keep things running smoothly which involves:
 * Writing tests
 * Upgrading packages and dependencies (and fixing anything that inevitably breaks)
 * Writing tests
+* Fix broken links in documentation
 
 When in doubt, just start writing tests, seriously... please.
 
