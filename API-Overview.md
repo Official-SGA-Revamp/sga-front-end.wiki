@@ -1,4 +1,6 @@
-# Laravell Endpoints
+# REST Endpoints
+
+**You should only send and receive JSON.**
 
 These are the endpoints accessible to the front-end.
 
