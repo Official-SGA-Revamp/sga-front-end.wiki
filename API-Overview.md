@@ -16,11 +16,15 @@ Not yet implemented
 
 #### Create (POST):
 ```
+// Request
 {
     “board_email”: <string>,
     “description” : <string>,
     “unix_timestamp” : <int>,
 }
+
+// Response
+// TODO: Document Response
 ```
 #### Read (GET)
 
@@ -38,6 +42,9 @@ Not yet implemented
 ## /contact-us/corse-concerns
 
 #### Create(POST):
+
+```
+// Request
 {
     “Course-number”: <string>,
     “Professor-name”: <string>,
@@ -48,11 +55,22 @@ Not yet implemented
     “solution”:<string>,
 }
 
+// Response
+// TODO: Document Response
+```
+
 #### Read (GET) :
+
+```
+// Request
 {
-		“cwid” : “”
-“description” : “” 
+    "cwid" : <string>,
+    "description" : <string> 
 }
+
+// Response
+// TODO: Document Response
+```
 
 #### Update (PUT)
 
