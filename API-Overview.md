@@ -24,20 +24,44 @@ Not yet implemented
 ```
 #### Read (GET)
 
-* won't do.
+* Won't Do.
 
 #### Update (PUT)
 
-* won't do.
+* Won't Do.
 
 #### Deleted (DELETE)
 
-* won't do.
+* Won't Do.
 
 
 ## /contact-us/corse-concerns
 
-Not yet implemented
+#### Create(POST):
+{
+    “Course-number”: <string>,
+    “Professor-name”: <string>,
+    “Complaint-Nature”: <string>,
+    “Concern-Description”: <string>,
+    “Peer-Concerns”: <string>,
+    “Spoken-to-Professor”: <string>,
+    “solution”:<string>,
+}
+
+#### Read (GET) :
+{
+		“cwid” : “”
+“description” : “” 
+}
+
+#### Update (PUT)
+
+* Won't Do. 
+
+#### Deleted (DELETE)
+
+* Won't Do.
+
 
 ## /food-allocations
 
