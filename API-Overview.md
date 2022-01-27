@@ -14,7 +14,7 @@ Not yet implemented
 
 ## /contact-us/comments
 
-### Create (POST):
+#### Create (POST):
 ```
 {
     “board_email”: <string>,
@@ -22,9 +22,17 @@ Not yet implemented
     “unix_timestamp” : <int>,
 }
 ```
-Read (GET) - not implemented.
-Update (PUT) - not implemented
-Deleted (DELETE) - not implemented
+#### Read (GET)
+
+* won't do.
+
+#### Update (PUT)
+
+* won't do.
+
+#### Deleted (DELETE)
+
+* won't do.
 
 
 ## /contact-us/corse-concerns
