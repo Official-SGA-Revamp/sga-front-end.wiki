@@ -14,7 +14,18 @@ Not yet implemented
 
 ## /contact-us/comments
 
-Not yet implemented
+### Create (POST):
+```
+{
+    “board_email”: <string>,
+    “description” : <string>,
+    “unix_timestamp” : <int>,
+}
+```
+Read (GET) - not implemented.
+Update (PUT) - not implemented
+Deleted (DELETE) - not implemented
+
 
 ## /contact-us/corse-concerns
 
